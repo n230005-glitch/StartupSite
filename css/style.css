@@ -46,7 +46,7 @@ nav a:hover {
     background: linear-gradient(
         rgba(0, 0, 0, 0.55),
         rgba(0, 0, 0, 0.55)
-    ), url("andhra-120.jpg");
+    ), url("images/andhra-120.jpg");
     background-size: cover;
     background-position: center;
     color: white;
